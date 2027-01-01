@@ -108,7 +108,7 @@ Finished pieces first, because they show the state of things faster than any fea
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - A function returns the picture for each frame; you get an MP4 with sound, live preview and an editor.
 - [Scar](https://github.com/OxFrancesco/scar) - A Remotion port with its own HTML, CSS and SVG layout. Previously called Blotion.
 - [Arteria](https://github.com/regueiroangel/arteria) - One JSON file in, one MP4 out, with a check for clipped or covered text.
-- [BloodyMary](https://github.com/seed-blocks/BloodyMary) - An agent writes a JSON scene with characters, type and sound, and gets a video and a list of faults in the movement. Apple silicon.
+- [BloodyMary](https://github.com/seed-blocks/BloodyMary) - Character animation and rigging engine: an agent writes a JSON scene with characters, type and sound, and gets a video and a list of faults in the movement. macOS on Apple silicon, Windows, Linux.
 - [bframes](https://github.com/DECRUX9812/bframes) - Programmatic video in the spirit of fframes.
 - [ffrblood](https://github.com/yadieldanger/ffrblood) - Keyframes, springs and SVG scenes, drawn on the CPU.
 - [Hema](https://github.com/GNTI-X/hema) - Programmatic video with whiteboard scenes, 3D characters and motion graphics.
